@@ -20,6 +20,7 @@ def folder_size(path):
 
             try:
                 total_size += os.path.getsize(file_path)
+
             except (PermissionError, OSError):
                 continue
 
@@ -35,6 +36,7 @@ def largest_files(path, n):
             try:
                 size = os.path.getsize(file_path)
                 file_list.append((size, file_path))
+
             except (PermissionError, OSError):
                 continue
 
@@ -57,7 +59,7 @@ def human_size(num_bytes):
         return str(round(num_bytes / (1024 ** 3), 2)) + " GB"
 
 print("================================")
-print("       PySentinel")
+print("       PySentinel ")
 print("================================")
 
 current_time = datetime.now()
@@ -75,6 +77,9 @@ print("Free Space:", round(free, 2), "GB")
 
 folder = input("\nEnter folder path to scan: ")
 
+folder_size_text = "N/A"
+status = "INVALID FOLDER"
+
 if os.path.isdir(folder):
 
     size = folder_size(folder)
@@ -89,24 +94,32 @@ if os.path.isdir(folder):
 
     biggest = largest_files(folder, 5)
 
-    for file_size, filepath in biggest:
-        print(filepath, "-", human_size(file_size))
+    if biggest:
+        for file_size, filepath in biggest:
+            print(filepath, "-", human_size(file_size))
+    else:
+        print("No files found in this folder.")
 
-    log_entry = (
-        formatted_time
-        + " | Free Space: " + str(round(free, 2)) + " GB"
-        + " | Folder Size: " + human_size(size)
-        + "\n"
-    )
-
-    with open("health_log.txt", "a") as file:
-        file.write(log_entry)
-
-    print("\nHealth report saved to health_log.txt")
+    folder_size_text = human_size(size)
+    status = "SUCCESS"
 
 else:
-    print("\nFolder does not exist! No report was saved.")
+    print("\nFolder does not exist!")
 
+log_entry = (
+    formatted_time
+    + " | Free Space: " + str(round(free, 2)) + " GB"
+    + " | Folder Size: " + folder_size_text
+    + " | Status: " + status
+    + "\n"
+)
+
+print("\nLog file location:", os.path.abspath("health_log.txt"))
+
+with open("health_log.txt", "a") as file:
+    file.write(log_entry)
+
+print("\nHealth report saved to health_log.txt")
 
 print("\nSystem Health Check Completed!")
 print("================================")
