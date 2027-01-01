@@ -4,11 +4,9 @@ from datetime import datetime
 
 def disk_usage(path):
     usage = shutil.disk_usage(path)
-
     total = usage.total / (1024 ** 3)
     used = usage.used / (1024 ** 3)
     free = usage.free / (1024 ** 3)
-
     return total, used, free
 
 def folder_size(path):
