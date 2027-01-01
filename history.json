@@ -1,0 +1,244 @@
+[
+    {
+        "timestamp": "26-12-2026 19:54:07",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 107.90 GB, Free: 368.00 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "OK",
+                "detail": "Folder Size: 1.24 GB"
+            },
+            {
+                "name": "Large File Check",
+                "status": "OK",
+                "detail": [
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Telegram Desktop\\Breaking Bad S01E01 720p x265.mkv",
+                        "size": 350.2
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\VSCodeUserSetup-x64-1.132.0.exe",
+                        "size": 226.78
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Antigravity-x64.exe",
+                        "size": 156.34
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\jre-8u511-windows-x64.exe",
+                        "size": 75.31
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\jre-8u503-windows-x64.exe",
+                        "size": 69.02
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "timestamp": "26-12-2026 19:56:12",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 107.93 GB, Free: 367.97 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "OK",
+                "detail": "Folder Size: 1.24 GB"
+            },
+            {
+                "name": "Large File Check",
+                "status": "OK",
+                "detail": [
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Telegram Desktop\\Breaking Bad S01E01 720p x265.mkv",
+                        "size": 350.2
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\VSCodeUserSetup-x64-1.132.0.exe",
+                        "size": 226.78
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Antigravity-x64.exe",
+                        "size": 156.34
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\jre-8u511-windows-x64.exe",
+                        "size": 75.31
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\jre-8u503-windows-x64.exe",
+                        "size": 69.02
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "timestamp": "28-12-2026 17:58:32",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 107.87 GB, Free: 368.03 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "OK",
+                "detail": "Folder Size: 1.24 GB"
+            },
+            {
+                "name": "Large File Check",
+                "status": "OK",
+                "detail": [
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Telegram Desktop\\Breaking Bad S01E01 720p x265.mkv",
+                        "size": 350.2
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\VSCodeUserSetup-x64-1.132.0.exe",
+                        "size": 226.78
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Antigravity-x64.exe",
+                        "size": 156.34
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\jre-8u511-windows-x64.exe",
+                        "size": 75.31
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\jre-8u503-windows-x64.exe",
+                        "size": 69.02
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "timestamp": "28-12-2026 18:00:09",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 107.96 GB, Free: 367.94 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "FAIL",
+                "detail": "Folder does not exist."
+            },
+            {
+                "name": "Large File Check",
+                "status": "FAIL",
+                "detail": "Folder does not exist."
+            }
+        ]
+    },
+    {
+        "timestamp": "01-01-2027 17:28:43",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 108.16 GB, Free: 367.74 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "OK",
+                "detail": "Folder Size: 1.24 GB"
+            },
+            {
+                "name": "Large File Check",
+                "status": "OK",
+                "detail": [
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Telegram Desktop\\Breaking Bad S01E01 720p x265.mkv",
+                        "size": 350.2
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\VSCodeUserSetup-x64-1.132.0.exe",
+                        "size": 226.78
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Antigravity-x64.exe",
+                        "size": 156.34
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "timestamp": "01-01-2027 17:32:53",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 108.15 GB, Free: 367.74 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "OK",
+                "detail": "Folder Size: 1.24 GB"
+            },
+            {
+                "name": "Large File Check",
+                "status": "OK",
+                "detail": [
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Telegram Desktop\\Breaking Bad S01E01 720p x265.mkv",
+                        "size": 350.2
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\VSCodeUserSetup-x64-1.132.0.exe",
+                        "size": 226.78
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Antigravity-x64.exe",
+                        "size": 156.34
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "timestamp": "01-01-2027 17:40:15",
+        "results": [
+            {
+                "name": "Disk Space Check",
+                "status": "OK",
+                "detail": "Total: 475.90 GB, Used: 108.17 GB, Free: 367.73 GB"
+            },
+            {
+                "name": "Folder Size Check",
+                "status": "OK",
+                "detail": "Folder Size: 1.24 GB"
+            },
+            {
+                "name": "Large File Check",
+                "status": "OK",
+                "detail": [
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Telegram Desktop\\Breaking Bad S01E01 720p x265.mkv",
+                        "size": 350.2
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\VSCodeUserSetup-x64-1.132.0.exe",
+                        "size": 226.78
+                    },
+                    {
+                        "file": "C:\\Users\\venka\\Downloads\\Antigravity-x64.exe",
+                        "size": 156.34
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,8 @@
+{
+    "disk_path": "C:\\",
+    "folders_to_check": [
+        "C:\\Users\\venka\\Downloads"
+    ],
+    "large_file_limit": 5,
+    "large_file_threshold_mb": 100
+}
